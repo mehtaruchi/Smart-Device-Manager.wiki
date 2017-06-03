@@ -11,8 +11,7 @@ The Android application, “Smart Device Manager”, has been proposed as part o
 
 ******Objectives******
 
-Following are the objectives that are fulfilled by successful completion of the system:To have a single application to configure, monitor and operate all the automation systems:
-
+Following are the objectives that are fulfilled by successful completion of the system
 * To have a single application to configure, monitor and operate all the automation systems:
 
     * Home automation system (Power module)
