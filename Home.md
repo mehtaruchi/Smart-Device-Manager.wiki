@@ -21,14 +21,14 @@ External Libraries: Event Bus,  MPAndroidChart, SpeedView, WaveLoadingView
 ##  Software Requirements
     * Android operating system version Jelly Bean (4.1) onwards
 
-# **SYSTEM ANALYSIS**
+# **SYSTEM ANALYSIS*
 
 ## Functional Requirements  
 
 * Communication Interface:
-      * Provide a choice for communication medium and timeout duration for server discovery.
-      * This should allow the user to use the application in whichever interface he wants to.
-      * Provide ‘Auto’ mode which does Bluetooth discovery for specified time and switches to Wi-Fi if no Bluetooth device 
+     * Provide a choice for communication medium and timeout duration for server discovery.
+     * This should allow the user to use the application in whichever interface he wants to.
+     * Provide ‘Auto’ mode which does Bluetooth discovery for specified time and switches to Wi-Fi if no Bluetooth device 
         found within specified time. This will be helpful when the user doesn’t want to implicitly state the communication 
         medium.
 
